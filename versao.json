@@ -1,6 +1,6 @@
 {
- "versao": "0.2.1",
- "arquivo": "pacotes/programa-0.2.1.zip",
- "sha256": "747751d067c809122a4435df676aeb55d28ece4583107e9a0df435b37f387c4c",
- "notas": "O programa agora percebe quando pulou um pedaço da sua fala e ouve de novo."
+ "versao": "0.3.0",
+ "arquivo": "pacotes/programa-0.3.0.zip",
+ "sha256": "5aafa347c8ea38425fc7ab7eac845a6c81ec608e819f2b6e2bf756ee4cb28c60",
+ "notas": "Agora você escolhe entre 4 estilos, vertical ou horizontal, e a cor da sua marca. Também dá para fazer outra versão do mesmo vídeo sem gravar de novo, e a edição ficou mais rápida."
 }
