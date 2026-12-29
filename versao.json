@@ -1,6 +1,6 @@
 {
- "versao": "0.5.2",
- "arquivo": "pacotes/programa-0.5.2.zip",
- "sha256": "9c6b8ccc3f092f6bddbb713fd5e6a8a6be8a16421d4294d721b06276a39961fc",
- "notas": "O recorte voltou a ser o anterior, que mantém o rosto inteiro mesmo com luz forte. A data saiu da tela e o vídeo ganha o nome do tema. Agora dá para excluir vídeos da lista e sair pelo botão Sair."
+ "versao": "0.6.0",
+ "arquivo": "pacotes/programa-0.6.0.zip",
+ "sha256": "6fc64eea501cdd0adf995cf0951692ccbf38b6d3644b13ba114c9ca7ce5e4648",
+ "notas": "O programa aprendeu ombro e coluna: manguito, escápula, lombar, pescoço, disco, nervo ciático e mais. A legenda não troca mais palavras comuns por partes do corpo. A barra de progresso do topo agora é opcional."
 }
