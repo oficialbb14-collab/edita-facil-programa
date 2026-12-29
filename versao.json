@@ -1,6 +1,6 @@
 {
- "versao": "0.5.0",
- "arquivo": "pacotes/programa-0.5.0.zip",
- "sha256": "80ee9561cd777cc35b5c2a95174ec900ebc35dccfb4cdcf1946bc9e756f62d54",
- "notas": "Tela nova: Meus vídeos com fila, botão Exportar e a aba Ajustar para corrigir a legenda, trocar a anatomia de cada cena, mudar títulos, letra, cores e música."
+ "versao": "0.5.1",
+ "arquivo": "pacotes/programa-0.5.1.zip",
+ "sha256": "ea05dd07c3d6d7bda533953c95c160a649cea95bfe6c7c7925b60aaac0060a1e",
+ "notas": "Exemplos dos estilos com imagens novas."
 }
