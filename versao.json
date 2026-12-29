@@ -1,6 +1,6 @@
 {
- "versao": "0.4.0",
- "arquivo": "pacotes/programa-0.4.0.zip",
- "sha256": "558608b08b34d22f73062507e6f6f23a88a0c739756327754b182b4997eebec4",
- "notas": "O programa abre na tela toda, com um recorte novo e mais limpo de você no vídeo. Os estilos Você na tela e Tela dividida ficaram bem mais rápidos."
+ "versao": "0.5.0",
+ "arquivo": "pacotes/programa-0.5.0.zip",
+ "sha256": "80ee9561cd777cc35b5c2a95174ec900ebc35dccfb4cdcf1946bc9e756f62d54",
+ "notas": "Tela nova: Meus vídeos com fila, botão Exportar e a aba Ajustar para corrigir a legenda, trocar a anatomia de cada cena, mudar títulos, letra, cores e música."
 }
