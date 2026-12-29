@@ -1,6 +1,6 @@
 {
- "versao": "0.3.0",
- "arquivo": "pacotes/programa-0.3.0.zip",
- "sha256": "5aafa347c8ea38425fc7ab7eac845a6c81ec608e819f2b6e2bf756ee4cb28c60",
- "notas": "Agora você escolhe entre 4 estilos, vertical ou horizontal, e a cor da sua marca. Também dá para fazer outra versão do mesmo vídeo sem gravar de novo, e a edição ficou mais rápida."
+ "versao": "0.4.0",
+ "arquivo": "pacotes/programa-0.4.0.zip",
+ "sha256": "558608b08b34d22f73062507e6f6f23a88a0c739756327754b182b4997eebec4",
+ "notas": "O programa abre na tela toda, com um recorte novo e mais limpo de você no vídeo. Os estilos Você na tela e Tela dividida ficaram bem mais rápidos."
 }
