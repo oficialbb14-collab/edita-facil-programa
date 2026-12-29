@@ -1,6 +1,6 @@
 {
- "versao": "0.5.1",
- "arquivo": "pacotes/programa-0.5.1.zip",
- "sha256": "ea05dd07c3d6d7bda533953c95c160a649cea95bfe6c7c7925b60aaac0060a1e",
- "notas": "Exemplos dos estilos com imagens novas."
+ "versao": "0.5.2",
+ "arquivo": "pacotes/programa-0.5.2.zip",
+ "sha256": "9c6b8ccc3f092f6bddbb713fd5e6a8a6be8a16421d4294d721b06276a39961fc",
+ "notas": "O recorte voltou a ser o anterior, que mantém o rosto inteiro mesmo com luz forte. A data saiu da tela e o vídeo ganha o nome do tema. Agora dá para excluir vídeos da lista e sair pelo botão Sair."
 }
