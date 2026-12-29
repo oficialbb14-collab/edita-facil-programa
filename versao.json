@@ -1,6 +1,6 @@
 {
- "versao": "0.6.0",
- "arquivo": "pacotes/programa-0.6.0.zip",
- "sha256": "6fc64eea501cdd0adf995cf0951692ccbf38b6d3644b13ba114c9ca7ce5e4648",
- "notas": "O programa aprendeu ombro e coluna: manguito, escápula, lombar, pescoço, disco, nervo ciático e mais. A legenda não troca mais palavras comuns por partes do corpo. A barra de progresso do topo agora é opcional."
+ "versao": "0.7.0",
+ "arquivo": "pacotes/programa-0.7.0.zip",
+ "sha256": "2b9f6cc1908594530ea6ae8787bf671f4ffa21c72a2a8bac368121bbaa318199",
+ "notas": "Quatro estilos novos: Consultório, Revista, Impacto e Caderno. O nome da parte do corpo não pula mais de lado no meio da cena."
 }
