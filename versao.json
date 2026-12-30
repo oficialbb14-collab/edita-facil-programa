@@ -1,6 +1,6 @@
 {
- "versao": "0.7.0",
- "arquivo": "pacotes/programa-0.7.0.zip",
- "sha256": "2b9f6cc1908594530ea6ae8787bf671f4ffa21c72a2a8bac368121bbaa318199",
- "notas": "Quatro estilos novos: Consultório, Revista, Impacto e Caderno. O nome da parte do corpo não pula mais de lado no meio da cena."
+ "versao": "0.7.1",
+ "arquivo": "pacotes/programa-0.7.1.zip",
+ "sha256": "f962e0ac6be18d8fffdb364a35b8b593c4b059e589bad5ea7a91d2c1e2c2752a",
+ "notas": "Estilo Revista sem o contorno branco em volta de você, e a anatomia fica no centro."
 }
