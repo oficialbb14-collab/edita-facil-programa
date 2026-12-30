@@ -1,6 +1,6 @@
 {
- "versao": "0.7.1",
- "arquivo": "pacotes/programa-0.7.1.zip",
- "sha256": "f962e0ac6be18d8fffdb364a35b8b593c4b059e589bad5ea7a91d2c1e2c2752a",
- "notas": "Estilo Revista sem o contorno branco em volta de você, e a anatomia fica no centro."
+ "versao": "0.7.2",
+ "arquivo": "pacotes/programa-0.7.2.zip",
+ "sha256": "ac610187b5ed0f277c4781dbfd35fb3dc204ff4c6bef5fd885101449d2a857c8",
+ "notas": "Estilo Consultório com a legenda no meio e maior. Estilo Revista sem o contorno branco em volta de você."
 }
