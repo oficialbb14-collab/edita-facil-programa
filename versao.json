@@ -1,6 +1,6 @@
 {
- "versao": "0.8.0",
- "arquivo": "pacotes/programa-0.8.0.zip",
- "sha256": "f84dfc0748f8a841064497703d897e0cbfd07c7da923f02c486b2c49a6a6e326",
- "notas": "Anatomia 3D nova: 27 peças refeitas, com costas, abdome e nervo ciático mais completos."
+ "versao": "0.9.1",
+ "arquivo": "pacotes/programa-0.9.1.zip",
+ "sha256": "3b1c442bfe4e0826c69b474c797e0efc28dd7c74fac2d257b5cd68d96dae166a",
+ "notas": "Manguito rotador músculo por músculo: infraespinhal, redondo menor e subescapular aparecem separados, com nome e função. Nomes ditos depressa ficam mais tempo na tela."
 }
