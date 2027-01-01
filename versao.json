@@ -1,6 +1,6 @@
 {
- "versao": "0.9.1",
- "arquivo": "pacotes/programa-0.9.1.zip",
- "sha256": "3b1c442bfe4e0826c69b474c797e0efc28dd7c74fac2d257b5cd68d96dae166a",
- "notas": "Manguito rotador músculo por músculo: infraespinhal, redondo menor e subescapular aparecem separados, com nome e função. Nomes ditos depressa ficam mais tempo na tela."
+ "versao": "0.9.2",
+ "arquivo": "pacotes/programa-0.9.2.zip",
+ "sha256": "ace28c8b6aa1981ac00bf0c2e231ba55e200951c6a26906181844ab82eb94f52",
+ "notas": "Os estilos agora mostram um vídeo de exemplo. Passe o mouse para ver a edição e use o botão Ver sem edição para comparar com a gravação original."
 }
