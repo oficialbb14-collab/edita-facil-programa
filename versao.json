@@ -1,6 +1,6 @@
 {
- "versao": "0.9.3",
- "arquivo": "pacotes/programa-0.9.3.zip",
- "sha256": "4c0d116a7aa7e65ea3dc0f4b2553fbddd2443dfb37e065ce4535d845e1cf4636",
- "notas": "Corrigido: a tela saía do lugar ao escolher a letra da legenda, o estilo ou o formato."
+ "versao": "0.9.4",
+ "arquivo": "pacotes/programa-0.9.4.zip",
+ "sha256": "664fd92c8fbac7438963a67a361c495cc04344f5a31292762890c85cd8bdb6e9",
+ "notas": "Novo estilo Alternado, com nível de edição Leve, Padrão ou Forte. Novas partes do corpo: quadril, tornozelo, panturrilha, calcanhar e pé."
 }
