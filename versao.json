@@ -1,6 +1,6 @@
 {
- "versao": "0.9.4",
- "arquivo": "pacotes/programa-0.9.4.zip",
- "sha256": "664fd92c8fbac7438963a67a361c495cc04344f5a31292762890c85cd8bdb6e9",
- "notas": "Novo estilo Alternado, com nível de edição Leve, Padrão ou Forte. Novas partes do corpo: quadril, tornozelo, panturrilha, calcanhar e pé."
+ "versao": "0.9.5",
+ "arquivo": "pacotes/programa-0.9.5.zip",
+ "sha256": "ee28753956ff14caee748d63649660850409ed4565505226be21a727357d25a8",
+ "notas": "Agora o programa também edita vídeos sobre assuntos gerais, sem citar parte do corpo: as palavras mais fortes da sua fala aparecem em letra gigante."
 }
